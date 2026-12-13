@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xで投稿</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="viewer">
+  <div id="ready" hidden>
+    <p class="tags" id="tags"></p>
+    <!-- 同じタブで開くほうがXアプリに切り替わりやすいため、target は付けない -->
+    <a class="button" id="post" style="display:block">Xで投稿</a>
+    <p>開いた画面のカメラアイコンから写真を撮れます。</p>
+    <p class="sub">このページを開いたままにしておくと、次の発表でもすぐ投稿できます。</p>
+  </div>
+  <p id="missing" hidden>ハッシュタグが見つかりません。QRコードをもう一度読み取ってください。</p>
+</main>
+<script src="tags.js"></script>
+<script>
+const tags = parseTags(new URLSearchParams(location.search).get("t") || "").filter(isValidTag);
+if (tags.length) {
+  document.getElementById("tags").textContent = formatTags(tags);
+  document.getElementById("post").href = buildPostUrl(tags);
+  document.getElementById("ready").hidden = false;
+} else {
+  document.getElementById("missing").hidden = false;
+}
+</script>
+</body>
+</html>

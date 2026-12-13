@@ -1,0 +1,37 @@
+:root { --bg:#f5f6f8; --card:#fff; --ink:#14171a; --sub:#5b6570; --line:#cfd5db; --btn:#14171a; --btn-ink:#fff; --err:#b3261e; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#101214; --card:#1b1e22; --ink:#f1f3f5; --sub:#a3adb8; --line:#3b424a; --btn:#f1f3f5; --btn-ink:#14171a; --err:#ff9d94; }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family: system-ui, "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif; line-height:1.7; }
+h1 { font-size:1.5rem; line-height:1.4; margin:0 0 .5rem; }
+p { margin:.5rem 0; }
+.sub { color:var(--sub); font-size:.95rem; }
+.error { color:var(--err); }
+.tags { font-weight:700; overflow-wrap:anywhere; }
+button, .button { display:inline-block; font:inherit; font-weight:700; padding:.75rem 1.25rem; border-radius:.75rem; border:1px solid var(--btn); background:var(--btn); color:var(--btn-ink); text-decoration:none; text-align:center; cursor:pointer; }
+button.secondary { background:transparent; color:var(--ink); border-color:var(--line); }
+:focus-visible { outline:3px solid #3b82f6; outline-offset:2px; }
+
+/* 主催者ページ */
+.host { max-width:40rem; margin:0 auto; padding:2rem 1rem; }
+label { font-weight:700; }
+input { font:inherit; width:100%; padding:.75rem; border:1px solid var(--line); border-radius:.75rem; background:var(--card); color:var(--ink); }
+form button { margin-top:1rem; }
+#result { margin-top:2rem; padding:1.5rem; background:var(--card); border-radius:1rem; text-align:center; }
+.qr { background:#fff; margin:0 auto; width:min(100%, 18rem); }
+.qr svg { display:block; width:100%; height:auto; }
+.actions { display:flex; flex-wrap:wrap; gap:.75rem; justify-content:center; margin:1rem 0; }
+.url { overflow-wrap:anywhere; font-size:.85rem; }
+dialog { border:0; padding:1rem; margin:0; width:100vw; height:100dvh; max-width:none; max-height:none; background:#fff; color:#14171a; text-align:center; }
+dialog[open] { display:flex; flex-direction:column; align-items:center; justify-content:center; }
+dialog .qr { width:min(90vw, 68dvh); }
+dialog .tags { font-size:clamp(1.25rem, 4vw, 3rem); line-height:1.3; }
+dialog p { margin:.25rem 0; }
+dialog button.secondary { color:#14171a; }
+
+/* 視聴者ページ: 親指が届く位置に大きなボタン */
+.viewer { min-height:100dvh; max-width:30rem; margin:0 auto; padding:1.5rem 1rem; display:flex; flex-direction:column; justify-content:center; text-align:center; }
+.viewer .tags { font-size:1.6rem; line-height:1.4; }
+.viewer .button { font-size:1.5rem; padding:2rem 1rem; margin:1.5rem 0; border-radius:1.25rem; }
