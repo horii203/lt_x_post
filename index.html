@@ -3,12 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>勉強会ポスト用QR作成</title>
+<meta name="theme-color" content="#000000">
+<title>LTag（エルタグ）｜LT会のポスト用QRコード作成</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main class="host">
-  <h1>勉強会ポスト用QR作成</h1>
+  <div>
+  <h1>LTを盛り上げよう</h1>
   <p class="sub">ハッシュタグを入力すると、参加者に見せるQRコードができます。</p>
   <form id="form">
     <label for="tags">ハッシュタグ</label>
@@ -17,6 +19,7 @@
     <p id="error" class="error" role="alert"></p>
     <button>QRコードを作る</button>
   </form>
+  </div>
 
   <section id="result" hidden>
     <div class="qr"></div>
@@ -28,6 +31,7 @@
     <p class="url"><a id="link" target="_blank" rel="noopener"></a></p>
     <p id="local" class="error" hidden>このURLはこのパソコンでしか開けません。スマホで試すには、公開するか、同じWi-Fi内のIPアドレスでこのページを開いてください。</p>
   </section>
+  <p class="empty">ここにQRコードが表示されます</p>
 </main>
 
 <dialog id="big" aria-label="QRコードの拡大表示">
