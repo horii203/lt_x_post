@@ -24,7 +24,7 @@
   </form>
   </div>
 
-  <section id="result" hidden>
+  <section id="result" hidden tabindex="-1">
     <div class="qr"></div>
     <p class="tags"></p>
     <div class="actions">
@@ -85,6 +85,7 @@ $("form").addEventListener("submit", (e) => {
   $("copy").textContent = "URLをコピー";
   $("result").hidden = false;
   $("result").scrollIntoView({ block: "nearest" });
+  $("result").focus();
 });
 
 $("enlarge").addEventListener("click", () => $("big").showModal());

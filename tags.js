@@ -14,7 +14,8 @@ function formatTags(tags) {
   return tags.map((t) => "#" + t).join(" ");
 }
 
+// 先頭の改行は、1行目を感想用に空けておくため（カーソル位置はXが決めるので指定できない）
 // 末尾の空白は、続けて入力したコメントがタグにくっつくのを防ぐため
 function buildPostUrl(tags) {
-  return "https://x.com/intent/post?text=" + encodeURIComponent(formatTags(tags) + " ");
+  return "https://x.com/intent/post?text=" + encodeURIComponent("\n" + formatTags(tags) + " ");
 }

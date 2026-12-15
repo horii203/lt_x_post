@@ -33,6 +33,8 @@ input:focus { outline:none; border-color:var(--tag); box-shadow:0 0 0 1px var(--
 .actions { display:grid; grid-template-columns:1fr 1fr; gap:.75rem; margin:1rem 0; }
 .actions button { padding-inline:.5rem; }
 .url { overflow-wrap:anywhere; word-break:normal; font-size:.85rem; line-height:1.5; }
+a:not(.button) { color:var(--sub); text-underline-offset:.2em; }
+a:not(.button):hover { color:var(--ink); }
 .url a { color:var(--sub); text-underline-offset:.2em; }
 .url a:hover { color:var(--ink); }
 #local { font-size:.9rem; text-align:left; }
@@ -54,8 +56,9 @@ dialog .qr { flex:none; width:min(90vw, 66dvh); }
 dialog .tags { font-size:clamp(1.25rem, 5dvh, 3rem); line-height:1.3; }
 
 /* 視聴者ページ: 親指が届く位置に大きなボタン */
-.viewer { min-height:100dvh; max-width:30rem; margin:0 auto; padding:1.5rem 1.25rem; display:flex; flex-direction:column; justify-content:center; text-align:center; }
+.viewer { min-height:100dvh; max-width:30rem; margin:0 auto; padding:1.5rem 1.25rem; display:flex; flex-direction:column; justify-content:center; text-align:center; position:relative; }
 .viewer .tags { font-size:2rem; font-weight:800; line-height:1.35; }
 .viewer .button { font-size:1.6rem; font-weight:800; padding:1.75rem 1rem; margin:2rem 0; }
+.about { position:absolute; bottom:1.5rem; left:1.25rem; right:1.25rem; font-size:.85rem; }
 
 @media (prefers-reduced-motion: reduce) { * { transition:none !important; } }
