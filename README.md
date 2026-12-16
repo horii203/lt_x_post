@@ -22,4 +22,4 @@ SNSや告知ページに載せるときは、「URLをコピー」で参加者�
 
 ## 使用ライブラリ
 
-[QR Code Generator for JavaScript](http://www.d-project.com/)（Kazuhiko Arase、MIT License）
+[QR Code Generator for JavaScript](https://github.com/kazuhikoarase/qrcode-generator)（Kazuhiko Arase、MIT License）
